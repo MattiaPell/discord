@@ -4,7 +4,7 @@ edition = "2024"
 
 [dependencies]
 openaction = "2.3"
-discord-ipc-rust = { git = "https://github.com/nekename/discord-ipc-rust.git" }
+discord-ipc-rust = { path = "/home/ubuntu/.cargo/git/checkouts/discord-ipc-rust-e3c811388af542f2/70d3aa5" }
 serde = "1.0"
 serde_json = "1.0"
 tokio = { version = "1.48", features = ["rt-multi-thread", "macros"] }
