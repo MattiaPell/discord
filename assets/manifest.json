@@ -57,6 +57,56 @@
 			"DisableAutomaticStates": true,
 			"SupportedInMultiActions": false,
 			"States": [{ "Image": "actions/pushtotalk_0" }, { "Image": "actions/pushtotalk_1" }]
+		},
+		{
+			"UUID": "me.amankhanna.oadiscord.voicechannel",
+			"Name": "Voice Channel",
+			"Icon": "actions/voicechannel_0",
+			"Tooltip": "Join or leave a voice channel",
+			"Controllers": ["Keypad"],
+			"PropertyInspectorPath": "pi/simple.html",
+			"DisableAutomaticStates": true,
+			"States": [{ "Image": "actions/voicechannel_0" }, { "Image": "actions/voicechannel_1" }]
+		},
+		{
+			"UUID": "me.amankhanna.oadiscord.textchannel",
+			"Name": "Text Channel",
+			"Icon": "actions/textchannel",
+			"Tooltip": "Select or deselect a text channel",
+			"Controllers": ["Keypad"],
+			"PropertyInspectorPath": "pi/simple.html",
+			"DisableAutomaticStates": true,
+			"States": [{ "Image": "actions/textchannel" }, { "Image": "actions/textchannel" }]
+		},
+		{
+			"UUID": "me.amankhanna.oadiscord.uservolume",
+			"Name": "User Volume",
+			"Icon": "actions/userVolumeControl",
+			"Tooltip": "Adjust user volume in voice channels",
+			"Controllers": ["Keypad"],
+			"PropertyInspectorPath": "pi/simple.html",
+			"DisableAutomaticStates": true,
+			"States": [{ "Image": "actions/userVolumeControl" }, { "Image": "actions/volumeControl" }]
+		},
+		{
+			"UUID": "me.amankhanna.oadiscord.serverstats",
+			"Name": "Server Stats",
+			"Icon": "actions/serverStats",
+			"Tooltip": "View server statistics",
+			"Controllers": ["Keypad"],
+			"PropertyInspectorPath": "pi/simple.html",
+			"DisableAutomaticStates": true,
+			"States": [{ "Image": "actions/serverStats" }, { "Image": "actions/serverStats" }]
+		},
+		{
+			"UUID": "me.amankhanna.oadiscord.audio-devices",
+			"Name": "Audio Devices",
+			"Icon": "actions/headphonesAndMicrophone",
+			"Tooltip": "Toggle audio input/output devices",
+			"Controllers": ["Keypad"],
+			"PropertyInspectorPath": "pi/simple.html",
+			"DisableAutomaticStates": true,
+			"States": [{ "Image": "actions/headphonesAndMicrophone" }, { "Image": "actions/headphonesAndMicrophone_1" }]
 		}
 	]
 }
